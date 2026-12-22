@@ -1,0 +1,15 @@
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# Build directories
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+*.log
